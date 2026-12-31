@@ -251,17 +251,13 @@ A reusable engineering standards framework designed to improve software quality,
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sandunanjana&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandunanjana&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img src="./assets/github-stats.svg" alt="GitHub Profile Statistics" width="100%" />
 
 </div>
 
-### Contribution Streak
-
 <div align="center">
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=sandunanjana&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+  <sub>Automatically updated every hour using GitHub Actions and GitHub GraphQL API.</sub>
 
 </div>
 
