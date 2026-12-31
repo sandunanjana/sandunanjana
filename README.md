@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sandun Anjana 👋
 
-<!--
-**sandunanjana/sandunanjana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Software Developer
+**Software Engineering | DevOps | Infrastructure**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Full-Stack Software Developer based in Sri Lanka, passionate about building secure, scalable, and reliable business applications.
+
+My expertise spans backend development with Java and Spring Boot, modern frontend development with React and TypeScript, relational database design, and production infrastructure management.
+
+I focus on delivering end-to-end software solutions, from requirements analysis and system architecture to implementation, deployment, and ongoing maintenance.
+
+### My Engineering Interests
+
+- Full-Stack Application Development
+- System Architecture & Database Design
+- REST API Design & Development
+- Application Security & Performance Optimization
+- Docker & CI/CD Automation
+- Ubuntu VPS & Nginx Server Management
+- Production Deployment & Monitoring
