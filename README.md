@@ -124,7 +124,7 @@ I focus on the complete software development lifecycle, from business requiremen
 ## Engineering Approach
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["Business Analysis & Requirements"]
     B["System Architecture"]
     C["Database & API Design"]
@@ -135,14 +135,7 @@ flowchart TD
     H["Production Deployment"]
     I["Monitoring & Maintenance"]
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-    G --> H
-    H --> I
+    A --> B --> C --> D --> E --> F --> G --> H --> I
 ```
 
 ---
