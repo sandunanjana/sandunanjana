@@ -138,3 +138,116 @@ flowchart TD
 ```
 
 ---
+
+## Featured Projects
+
+### ✈️ Airline Post-Flight Data System (PFDS)
+
+**Domain:** Airline Operations & Data Management
+
+A centralized platform for managing post-flight operational data, document processing, and operational reporting.
+
+**Key Features:**
+- Flight data management
+- OCR-based document processing
+- Role-based access control
+- Operational reporting
+- Secure production deployment
+
+**Technology Stack:** Java, Spring Boot, React, MySQL, Docker, Ubuntu
+
+---
+
+### 💳 Airline Refund Monitoring System (RMS)
+
+**Domain:** Financial Operations & Workflow Automation
+
+A centralized business application designed to manage airline refund requests, departmental workflows, financial approvals, and request tracking.
+
+**Key Features:**
+- Refund request management
+- Multi-department approval workflows
+- Passenger and agent request tracking
+- OTP-based verification
+- Automated email notifications
+
+**Technology Stack:** Java, Spring Boot, React, MySQL, Microsoft Graph, Docker
+
+---
+
+### 👥 Airline Group Booking Management System
+
+**Domain:** Airline Commercial Operations
+
+A business application for managing airline group booking requests, quotations, and commercial operations.
+
+**Key Features:**
+- Group booking request management
+- Quotation management
+- Commercial workflow management
+
+**Planned Enhancements:**
+- Finance workflow integration
+- Top-up management
+- Fare filing management
+- Refund workflow integration
+
+**Engineering Areas:** Full-Stack Development, Database Design, Workflow Automation
+
+---
+
+### 🏢 Employee Leave Management System
+
+**Domain:** Human Resource Management
+
+An internal business application designed to streamline employee leave requests and administrative operations.
+
+**Key Features:**
+- Employee leave request management
+- Leave balance management
+- Administrative controls
+- OTP-based employee authentication
+- Secure session management
+
+**Technology Stack:** Java, Spring Boot, REST APIs, MySQL, JWT
+
+---
+
+### 📊 Airline Business Intelligence & Analytics
+
+**Domain:** Commercial Reporting & Data Analytics
+
+Business intelligence dashboards designed to support airline commercial analysis and data-driven decision-making.
+
+**Key Areas:**
+- Commercial performance analysis
+- Operational reporting
+- Interactive data visualization
+- Business performance monitoring
+
+**Tools & Technologies:** Looker Studio, Business Intelligence, Data Visualization
+
+---
+
+### 📚 Software Engineering Standards Framework
+
+**Domain:** Software Quality & AI-Assisted Engineering
+
+A reusable engineering standards framework designed to improve software quality, security, performance, and consistency across software projects.
+
+**Key Areas:**
+- Frontend security standards
+- Backend security standards
+- Frontend performance standards
+- Backend performance standards
+- Task-specific engineering standards retrieval
+- Documentation-driven development
+- Structured AI-assisted engineering workflows
+
+**Engineering Areas:** Software Architecture, OWASP, Application Security, Performance Engineering, AI-Assisted Development
+
+---
+
+> Project descriptions are provided for professional portfolio purposes. Proprietary source code, confidential business information, and internal infrastructure details are not publicly disclosed.
+
+---
