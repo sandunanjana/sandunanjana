@@ -98,3 +98,43 @@ I focus on the complete software development lifecycle, from business requiremen
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge)
 
 ---
+
+## Engineering Expertise
+
+| Engineering Area | Core Capabilities |
+|---|---|
+| 📋 **Business Analysis & Requirements Engineering** | Business requirements analysis, functional and non-functional requirements, workflow design, technical documentation, SDLC planning |
+| 🏗️ **Software Architecture & System Design** | Layered architecture, modular system design, REST API architecture, system integration, maintainable application design |
+| ⚙️ **Backend Engineering** | Enterprise application development, REST APIs, business logic, transaction management, workflow automation, exception handling |
+| 💻 **Frontend Engineering** | Responsive applications, reusable components, interactive dashboards, API integration, state management, role-based interfaces |
+| 🗄️ **Database Engineering** | Relational database design, ER modelling, normalization, SQL optimization, indexing, backup and recovery |
+| 🛡️ **Application Security** | Authentication, authorization, RBAC, JWT, MFA, OTP, input validation, security auditing, vulnerability remediation |
+| ⚡ **Performance & Reliability Engineering** | Backend and frontend optimization, database performance, resource management, concurrency, production troubleshooting |
+| 🚀 **DevOps & Infrastructure Engineering** | Docker, Ubuntu VPS administration, Nginx, CI/CD, DNS, SSL/TLS, production monitoring and maintenance |
+| 🤖 **AI-Assisted Software Engineering** | Documentation-driven development, reusable engineering standards, context engineering, AI-assisted code review, controlled feature implementation |
+
+### Engineering Approach
+
+```mermaid
+flowchart TD
+    A["Business Analysis & Requirements"]
+    B["System Architecture"]
+    C["Database & API Design"]
+    D["UX & UI Design"]
+    E["Controlled Development"]
+    F["Functional & Integration Testing"]
+    G["Security & Performance Verification"]
+    H["Production Deployment"]
+    I["Monitoring & Maintenance"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+```
+
+---
